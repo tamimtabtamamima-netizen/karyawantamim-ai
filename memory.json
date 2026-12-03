@@ -74,9 +74,14 @@
       "ts": "2026-12-02T11:05:33.893088+00:00",
       "task": "daily_digest",
       "result": "- **Model CellGemma untuk Akselerasi Terapi Kanker (CellGemma – Model built to help accelerate discovery of new cancer therapies)**\n  Model AI baru dari Google DeepMind ini dirancang khusus untuk membantu para peneliti mempercepat penemuan terapi kanker baru. Kehadirannya membuka peluang bagi develo"
+    },
+    {
+      "ts": "2026-12-03T11:14:01.877158+00:00",
+      "task": "daily_digest",
+      "result": "### 1. Anatomi Rantai Pembunuhan AI (Anatomy of an AI Kill Chain)\n- **Ringkasan:** Artikel ini memetakan bagaimana sistem kecerdasan buatan dapat dieksploitasi atau digunakan dalam skenario serangan siber dan militer modern. Bagi developer dan CTO, pemahaman ini krusial untuk mengantisipasi risiko k"
     }
   ],
-  "context": "[2026-12-02T11:05:33.893092+00:00] daily_digest: - **Model CellGemma untuk Akselerasi Terapi Kanker (CellGemma – Model built to help accelerate discovery of new cancer therapies)**\n  Model AI baru dari Google DeepMind ini dirancang khusus untuk memb",
+  "context": "[2026-12-03T11:14:01.877161+00:00] daily_digest: ### 1. Anatomi Rantai Pembunuhan AI (Anatomy of an AI Kill Chain)\n- **Ringkasan:** Artikel ini memetakan bagaimana sistem kecerdasan buatan dapat dieksploitasi atau digunakan dalam skenario serangan s",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-02T11:05:33.893098+00:00"
+  "updated_at": "2026-12-03T11:14:01.877171+00:00"
 }
