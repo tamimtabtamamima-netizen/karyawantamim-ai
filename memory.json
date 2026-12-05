@@ -84,9 +84,14 @@
       "ts": "2026-12-04T09:57:36.574931+00:00",
       "task": "daily_digest",
       "result": "- Menjaga Keamanan Koneksi HTTPS di Chrome (Keeping HTTPS Connections Safe in Chrome)\n  Google mengumumkan peningkatan sistem keamanan di Chrome untuk melindungi lalu lintas HTTPS dari ancaman eksploitasi modern. Bagi developer, pembaruan ini menuntut standar implementasi sertifikat dan enkripsi yan"
+    },
+    {
+      "ts": "2026-12-05T09:43:30.503121+00:00",
+      "task": "daily_digest",
+      "result": "- **Google Play Integrity Mengunci Sistem Operasi Alternatif (Google Play Integrity locks out alternative operating systems)**\n  Penerapan Google Play Integrity semakin memperketat pembatasan pada perangkat yang menggunakan OS alternatif kustom. Hal ini menjadi tantangan besar bagi developer yang in"
     }
   ],
-  "context": "[2026-12-04T09:57:36.574934+00:00] daily_digest: - Menjaga Keamanan Koneksi HTTPS di Chrome (Keeping HTTPS Connections Safe in Chrome)\n  Google mengumumkan peningkatan sistem keamanan di Chrome untuk melindungi lalu lintas HTTPS dari ancaman eksploi",
+  "context": "[2026-12-05T09:43:30.503126+00:00] daily_digest: - **Google Play Integrity Mengunci Sistem Operasi Alternatif (Google Play Integrity locks out alternative operating systems)**\n  Penerapan Google Play Integrity semakin memperketat pembatasan pada per",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-04T09:57:36.574938+00:00"
+  "updated_at": "2026-12-05T09:43:30.503133+00:00"
 }
