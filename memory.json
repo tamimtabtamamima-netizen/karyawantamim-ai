@@ -89,9 +89,14 @@
       "ts": "2026-12-05T09:43:30.503121+00:00",
       "task": "daily_digest",
       "result": "- **Google Play Integrity Mengunci Sistem Operasi Alternatif (Google Play Integrity locks out alternative operating systems)**\n  Penerapan Google Play Integrity semakin memperketat pembatasan pada perangkat yang menggunakan OS alternatif kustom. Hal ini menjadi tantangan besar bagi developer yang in"
+    },
+    {
+      "ts": "2026-12-06T09:43:26.710460+00:00",
+      "task": "daily_digest",
+      "result": "- **OpenSSH Menambahkan Dukungan untuk Komposit ML-DSA 87 / ECDSA p384** (OpenSSH adds support for composite ML-DSA 87 / ECDSA p384)\n  OpenSSH kini mulai mengintegrasikan kriptografi tahan kuantum melalui dukungan tanda tangan hibrida ML-DSA dan ECDSA. Langkah ini krusial bagi developer dan CTO untu"
     }
   ],
-  "context": "[2026-12-05T09:43:30.503126+00:00] daily_digest: - **Google Play Integrity Mengunci Sistem Operasi Alternatif (Google Play Integrity locks out alternative operating systems)**\n  Penerapan Google Play Integrity semakin memperketat pembatasan pada per",
+  "context": "[2026-12-06T09:43:26.710466+00:00] daily_digest: - **OpenSSH Menambahkan Dukungan untuk Komposit ML-DSA 87 / ECDSA p384** (OpenSSH adds support for composite ML-DSA 87 / ECDSA p384)\n  OpenSSH kini mulai mengintegrasikan kriptografi tahan kuantum mel",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-05T09:43:30.503133+00:00"
+  "updated_at": "2026-12-06T09:43:26.710472+00:00"
 }
