@@ -94,9 +94,14 @@
       "ts": "2026-12-06T09:43:26.710460+00:00",
       "task": "daily_digest",
       "result": "- **OpenSSH Menambahkan Dukungan untuk Komposit ML-DSA 87 / ECDSA p384** (OpenSSH adds support for composite ML-DSA 87 / ECDSA p384)\n  OpenSSH kini mulai mengintegrasikan kriptografi tahan kuantum melalui dukungan tanda tangan hibrida ML-DSA dan ECDSA. Langkah ini krusial bagi developer dan CTO untu"
+    },
+    {
+      "ts": "2026-12-07T10:03:32.820983+00:00",
+      "task": "daily_digest",
+      "result": "- **Aturan Desain Perangkat Keras yang Pantang Dilanggar** (Hardware design rules you should never break)\n  Artikel ini krusial bagi developer perangkat keras dan CTO untuk menghindari kesalahan fatal yang dapat membengkakkan biaya produksi serta memperlambat *time-to-market*. Panduan ini menyoroti "
     }
   ],
-  "context": "[2026-12-06T09:43:26.710466+00:00] daily_digest: - **OpenSSH Menambahkan Dukungan untuk Komposit ML-DSA 87 / ECDSA p384** (OpenSSH adds support for composite ML-DSA 87 / ECDSA p384)\n  OpenSSH kini mulai mengintegrasikan kriptografi tahan kuantum mel",
+  "context": "[2026-12-07T10:03:32.820988+00:00] daily_digest: - **Aturan Desain Perangkat Keras yang Pantang Dilanggar** (Hardware design rules you should never break)\n  Artikel ini krusial bagi developer perangkat keras dan CTO untuk menghindari kesalahan fatal",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-06T09:43:26.710472+00:00"
+  "updated_at": "2026-12-07T10:03:32.820996+00:00"
 }
