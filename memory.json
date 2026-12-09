@@ -104,9 +104,14 @@
       "ts": "2026-12-08T09:57:32.639905+00:00",
       "task": "daily_digest",
       "result": "### Sepuluh Tahun Lalu Saya Meminta Bantuan HN (Ten years ago I asked HN for help)\n- **Ringkasan:** Postingan ini merefleksikan perjalanan satu dekade dan bagaimana komunitas tech awal memengaruhi pertumbuhan sebuah produk. Bagi developer, kisah retrospektif ini menunjukkan pentingnya dukungan komun"
+    },
+    {
+      "ts": "2026-12-09T10:33:59.574010+00:00",
+      "task": "daily_digest",
+      "result": "- **Verifikasi Formal untuk Program Rust di Lean 4 (Anneal – Formal verification for Rust programs in Lean 4)**\n  Alat baru dari Google ini memungkinkan developer melakukan verifikasi matematis terhadap kode Rust menggunakan proof assistant Lean 4. Pendekatan ini sangat penting bagi CTO yang ingin m"
     }
   ],
-  "context": "[2026-12-08T09:57:32.639913+00:00] daily_digest: ### Sepuluh Tahun Lalu Saya Meminta Bantuan HN (Ten years ago I asked HN for help)\n- **Ringkasan:** Postingan ini merefleksikan perjalanan satu dekade dan bagaimana komunitas tech awal memengaruhi per",
+  "context": "[2026-12-09T10:33:59.574013+00:00] daily_digest: - **Verifikasi Formal untuk Program Rust di Lean 4 (Anneal – Formal verification for Rust programs in Lean 4)**\n  Alat baru dari Google ini memungkinkan developer melakukan verifikasi matematis terhad",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-08T09:57:32.639922+00:00"
+  "updated_at": "2026-12-09T10:33:59.574018+00:00"
 }
