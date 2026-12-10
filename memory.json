@@ -109,9 +109,14 @@
       "ts": "2026-12-09T10:33:59.574010+00:00",
       "task": "daily_digest",
       "result": "- **Verifikasi Formal untuk Program Rust di Lean 4 (Anneal – Formal verification for Rust programs in Lean 4)**\n  Alat baru dari Google ini memungkinkan developer melakukan verifikasi matematis terhadap kode Rust menggunakan proof assistant Lean 4. Pendekatan ini sangat penting bagi CTO yang ingin m"
+    },
+    {
+      "ts": "2026-12-10T10:37:28.298520+00:00",
+      "task": "daily_digest",
+      "result": "### Jalankan iOS 27 sebagai Aplikasi di Android (Run iOS 27 as an App on Android)\nProyek open-source ini memungkinkan sistem operasi iOS berjalan di atas platform Android sebagai sebuah aplikasi. Inovasi ini memberikan wawasan mendalam bagi developer mobile mengenai teknik virtualisasi lintas platfo"
     }
   ],
-  "context": "[2026-12-09T10:33:59.574013+00:00] daily_digest: - **Verifikasi Formal untuk Program Rust di Lean 4 (Anneal – Formal verification for Rust programs in Lean 4)**\n  Alat baru dari Google ini memungkinkan developer melakukan verifikasi matematis terhad",
+  "context": "[2026-12-10T10:37:28.298523+00:00] daily_digest: ### Jalankan iOS 27 sebagai Aplikasi di Android (Run iOS 27 as an App on Android)\nProyek open-source ini memungkinkan sistem operasi iOS berjalan di atas platform Android sebagai sebuah aplikasi. Inov",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-09T10:33:59.574018+00:00"
+  "updated_at": "2026-12-10T10:37:28.298530+00:00"
 }
