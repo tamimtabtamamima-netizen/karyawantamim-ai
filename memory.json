@@ -124,9 +124,14 @@
       "ts": "2026-12-12T10:06:34.950437+00:00",
       "task": "daily_digest",
       "result": "### 1. GPT-6.3 Astra (GPT-6.3 Astra)\nOpenAI kembali merilis model AI terbaru yang menjanjikan peningkatan performa drastis dalam penalaran dan efisiensi eksekusi kode. Bagi para developer, pembaruan ini akan mengubah cara kita mengintegrasikan agen otonom yang lebih andal ke dalam siklus pengembanga"
+    },
+    {
+      "ts": "2026-12-13T10:16:56.704225+00:00",
+      "task": "daily_digest",
+      "result": "- **Memori C dan C++ yang Aman dengan Pengecekan Waktu Kompilasi (Memory safe C and C++, checked at compile time)**\n  Proyek ini menawarkan pendekatan baru untuk menghadirkan keamanan memori pada bahasa C dan C++ melalui validasi saat waktu kompilasi. Bagi developer, inovasi ini mempermudah pencegah"
     }
   ],
-  "context": "[2026-12-12T10:06:34.950441+00:00] daily_digest: ### 1. GPT-6.3 Astra (GPT-6.3 Astra)\nOpenAI kembali merilis model AI terbaru yang menjanjikan peningkatan performa drastis dalam penalaran dan efisiensi eksekusi kode. Bagi para developer, pembaruan i",
+  "context": "[2026-12-13T10:16:56.704233+00:00] daily_digest: - **Memori C dan C++ yang Aman dengan Pengecekan Waktu Kompilasi (Memory safe C and C++, checked at compile time)**\n  Proyek ini menawarkan pendekatan baru untuk menghadirkan keamanan memori pada baha",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-12T10:06:34.950477+00:00"
+  "updated_at": "2026-12-13T10:16:56.704241+00:00"
 }
