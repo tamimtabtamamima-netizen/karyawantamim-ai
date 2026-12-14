@@ -129,9 +129,14 @@
       "ts": "2026-12-13T10:16:56.704225+00:00",
       "task": "daily_digest",
       "result": "- **Memori C dan C++ yang Aman dengan Pengecekan Waktu Kompilasi (Memory safe C and C++, checked at compile time)**\n  Proyek ini menawarkan pendekatan baru untuk menghadirkan keamanan memori pada bahasa C dan C++ melalui validasi saat waktu kompilasi. Bagi developer, inovasi ini mempermudah pencegah"
+    },
+    {
+      "ts": "2026-12-14T10:44:22.251504+00:00",
+      "task": "daily_digest",
+      "result": "### 1. Saya Meninggalkan Canonical dan Berencana Mendukung Perangkat Lunak Open Source di Namibia (I’m Leaving Canonical and Planning to Support Open Source Software in Namibia)\nPerekrutan talenta dan kontributor senior dari perusahaan besar seperti Canonical untuk membangun ekosistem open source lo"
     }
   ],
-  "context": "[2026-12-13T10:16:56.704233+00:00] daily_digest: - **Memori C dan C++ yang Aman dengan Pengecekan Waktu Kompilasi (Memory safe C and C++, checked at compile time)**\n  Proyek ini menawarkan pendekatan baru untuk menghadirkan keamanan memori pada baha",
+  "context": "[2026-12-14T10:44:22.251509+00:00] daily_digest: ### 1. Saya Meninggalkan Canonical dan Berencana Mendukung Perangkat Lunak Open Source di Namibia (I’m Leaving Canonical and Planning to Support Open Source Software in Namibia)\nPerekrutan talenta dan",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-13T10:16:56.704241+00:00"
+  "updated_at": "2026-12-14T10:44:22.251515+00:00"
 }
