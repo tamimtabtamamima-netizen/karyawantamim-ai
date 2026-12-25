@@ -184,9 +184,14 @@
       "ts": "2026-12-24T16:01:48.884005+00:00",
       "task": "daily_digest",
       "result": "- **Hakim Melarang Kacamata Meta Berlaku Efektif Segera di Belanda** (Judge Bans Meta Glasses Effective Immediately in the Netherlands)\n  Keputusan pengadilan ini menjadi preseden hukum yang krusial bagi pengembang perangkat keras, khususnya terkait regulasi privasi data dan pengawasan di Uni Eropa."
+    },
+    {
+      "ts": "2026-12-25T16:09:52.242258+00:00",
+      "task": "daily_digest",
+      "result": "### Menemukan Pintu Belakang pada Laptop NixOS (Found a backdoor on my NixOS laptop)\nKasus ini menyoroti risiko keamanan rantai pasok lokal yang menyamar sebagai layanan pembaruan sistem yang sah. Kejadian ini menjadi pengingat penting bagi developer dan CTO untuk selalu mengaudit layanan latar bela"
     }
   ],
-  "context": "[2026-12-24T16:01:48.884008+00:00] daily_digest: - **Hakim Melarang Kacamata Meta Berlaku Efektif Segera di Belanda** (Judge Bans Meta Glasses Effective Immediately in the Netherlands)\n  Keputusan pengadilan ini menjadi preseden hukum yang krusial b",
+  "context": "[2026-12-25T16:09:52.242262+00:00] daily_digest: ### Menemukan Pintu Belakang pada Laptop NixOS (Found a backdoor on my NixOS laptop)\nKasus ini menyoroti risiko keamanan rantai pasok lokal yang menyamar sebagai layanan pembaruan sistem yang sah. Kej",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-24T16:01:48.884014+00:00"
+  "updated_at": "2026-12-25T16:09:52.242268+00:00"
 }
