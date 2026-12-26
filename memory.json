@@ -189,9 +189,14 @@
       "ts": "2026-12-25T16:09:52.242258+00:00",
       "task": "daily_digest",
       "result": "### Menemukan Pintu Belakang pada Laptop NixOS (Found a backdoor on my NixOS laptop)\nKasus ini menyoroti risiko keamanan rantai pasok lokal yang menyamar sebagai layanan pembaruan sistem yang sah. Kejadian ini menjadi pengingat penting bagi developer dan CTO untuk selalu mengaudit layanan latar bela"
+    },
+    {
+      "ts": "2026-12-26T15:26:47.830228+00:00",
+      "task": "daily_digest",
+      "result": "- **Alternatif Nix yang Lebih Sederhana dan Cepat (Simpler, Faster, Alternative to Nix)**\n  Alat baru ini menawarkan pendekatan manajemen sistem dan dependensi yang lebih ringan dibandingkan Nix. Hal ini sangat menarik bagi developer yang ingin merasakan manfaat *reproducible builds* tanpa harus men"
     }
   ],
-  "context": "[2026-12-25T16:09:52.242262+00:00] daily_digest: ### Menemukan Pintu Belakang pada Laptop NixOS (Found a backdoor on my NixOS laptop)\nKasus ini menyoroti risiko keamanan rantai pasok lokal yang menyamar sebagai layanan pembaruan sistem yang sah. Kej",
+  "context": "[2026-12-26T15:26:47.830234+00:00] daily_digest: - **Alternatif Nix yang Lebih Sederhana dan Cepat (Simpler, Faster, Alternative to Nix)**\n  Alat baru ini menawarkan pendekatan manajemen sistem dan dependensi yang lebih ringan dibandingkan Nix. Hal ",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-25T16:09:52.242268+00:00"
+  "updated_at": "2026-12-26T15:26:47.830243+00:00"
 }
