@@ -214,9 +214,14 @@
       "ts": "2026-12-30T19:28:40.346385+00:00",
       "task": "daily_digest",
       "result": "- **Ladybird Kini Tersedia untuk Windows (Ladybird is now available for Windows)**\n  Browser independen Ladybird kini memperluas jangkauannya dengan merilis versi alpha untuk sistem operasi Windows. Perkembangan ini penting bagi developer karena menawarkan alternatif mesin browser baru di luar ekosi"
+    },
+    {
+      "ts": "2026-12-31T16:55:06.802997+00:00",
+      "task": "daily_digest",
+      "result": "- **Aplikasi Desktop ChatGPT Mengunggah Kode Lokal Meskipun Fitur Pelatihan dan Analitik Dimatikan** (ChatGPT Desktop uploads local code with training and analytics off)\n  Aplikasi desktop ChatGPT ditemukan tetap mengirimkan kode lokal ke server meskipun pengaturan *training* dan *analytics* telah d"
     }
   ],
-  "context": "[2026-12-30T19:28:40.346394+00:00] daily_digest: - **Ladybird Kini Tersedia untuk Windows (Ladybird is now available for Windows)**\n  Browser independen Ladybird kini memperluas jangkauannya dengan merilis versi alpha untuk sistem operasi Windows. P",
+  "context": "[2026-12-31T16:55:06.803007+00:00] daily_digest: - **Aplikasi Desktop ChatGPT Mengunggah Kode Lokal Meskipun Fitur Pelatihan dan Analitik Dimatikan** (ChatGPT Desktop uploads local code with training and analytics off)\n  Aplikasi desktop ChatGPT dit",
   "created_at": "2026-11-19T09:25:04.855703+00:00",
-  "updated_at": "2026-12-30T19:28:40.346403+00:00"
+  "updated_at": "2026-12-31T16:55:06.803016+00:00"
 }
